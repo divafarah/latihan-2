@@ -48,6 +48,13 @@ class FirstScreen extends StatelessWidget {
       body: Container(
         decoration: const BoxDecoration(
           color: Colors.red,
+          boxShadow: [
+            BoxShadow(
+              color: Colors.black,
+              offset: Offset(3, 6),
+              blurRadius: 10,
+            ),
+          ],
         ),
         child: const Text(
           'Hi',
